@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10243b">
-  <meta name="description" content="Download a complete 45-minute offline geography lesson on international freight. Explore the documented Khorgos–Baku shipment and try the classroom activity.">
-  <meta property="og:title" content="LogiVoyra Academy | Freight geography for schools">
-  <meta property="og:description" content="Download a complete 45-minute offline geography lesson on international freight. Explore the documented Khorgos–Baku shipment and try the classroom activity.">
-  <title>LogiVoyra Academy | Freight geography for schools</title>
+  <meta name="description" content="A school geography project founded by Hasan Habibzada. See how masterclasses and industry materials introduce students to freight logistics.">
+  <meta property="og:title" content="LogiVoyra Academy | Freight logistics for schools">
+  <meta property="og:description" content="A school geography project founded by Hasan Habibzada. See how masterclasses and industry materials introduce students to freight logistics.">
+  <title>LogiVoyra Academy | Freight logistics for schools</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="styles.css">
   <script defer src="copy.js"></script>
+  <script defer src="confirmation.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body id="top">
@@ -23,10 +24,9 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-copy="menu">Menu</button>
       <nav class="site-nav" id="site-nav" data-aria="navLabel" aria-label="Main navigation">
         <a href="#learn" data-copy="navLearn">About</a>
-        <a href="#toolkit" data-copy="navToolkit">Teacher toolkit</a>
-        <a href="#case" data-copy="navCase">Freight case</a>
-        <a href="#activity" data-copy="navActivity">Activity</a>
-        <a href="#pilot" data-copy="navPilot">Pilot</a>
+        <a href="#workshop" data-copy="navWorkshop">First masterclass</a>
+        <a href="#reach" data-copy="navReach">School reach</a>
+        <a href="#confirmation" data-copy="navConfirmation">Confirmation</a>
       </nav>
       <div class="languages" role="group" data-aria="languageLabel" aria-label="Site language">
         <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
@@ -40,20 +40,16 @@
     <section class="hero" aria-labelledby="hero-heading">
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-heading">
-            <span data-copy="heroLead">Teach geography</span>
-            <span class="hero-emphasis" data-copy="heroEmphasis">with real freight</span>
-          </h1>
-          <p data-copy="heroText">Bring a documented shipment into the classroom. LogiVoyra Academy gives teachers a complete 45-minute lesson on international logistics that works offline.</p>
+          <h1 id="hero-heading"><span data-copy="heroLead">Freight logistics</span><span class="hero-emphasis" data-copy="heroEmphasis">for schools</span></h1>
+          <p data-copy="heroText">Hasan Habibzada founded LogiVoyra Academy to bring international freight into school geography through masterclasses, real industry materials and team exercises.</p>
           <div class="hero-actions">
-            <a class="button button-gold" href="downloads/LogiVoyra_Academy_Teacher_Toolkit.pptx" download data-copy="downloadLesson">Download lesson</a>
-            <a class="button button-outline" href="#case" data-copy="openCase">Open the Khorgos–Baku case</a>
+            <a class="button button-gold" href="#workshop" data-copy="openWorkshop">See the first masterclass</a>
+            <a class="button button-outline" href="#reach" data-copy="openReach">School reach</a>
           </div>
-          <small class="hero-format" data-copy="heroFormat">PowerPoint · 25 slides · Use offline</small>
         </div>
         <figure class="hero-photo">
-          <img class="hero-image" src="assets/photos/road-freight.webp" alt="A white tractor unit with a semi-trailer parked at a freight yard" data-alt="truckAlt" fetchpriority="high">
-          <figcaption data-copy="truckCaption">Road freight equipment from the industry materials</figcaption>
+          <img class="hero-image" src="assets/photos/leading-the-masterclass.webp" alt="Hasan Habibzada with a pointer by the classroom board" data-alt="heroAlt" fetchpriority="high">
+          <figcaption data-copy="heroCaption">Hasan Habibzada leading the first masterclass</figcaption>
         </figure>
       </div>
     </section>
@@ -62,183 +58,63 @@
       <div class="shell learn-grid">
         <div>
           <h2 id="learn-heading" data-copy="learnHeading">What students learn</h2>
-          <p class="section-intro" data-copy="learnIntro">Students use a real shipment to see how geography shapes freight decisions. Teams turn maps, cargo figures and paperwork into a delivery plan they can explain to the class.</p>
+          <p class="section-intro" data-copy="learnIntro">Students plan deliveries using the kinds of maps and paperwork handled by freight companies. They discuss their choices and explain how a change in time, weight or cost would affect the plan.</p>
           <p class="credit" data-copy="materialCredit">Industry materials from ABADA and the private sector.</p>
         </div>
         <ul class="competencies">
           <li><h3 data-copy="skillMap">Read transport maps</h3><p data-copy="skillMapText">Find the origin, destination and transfer points.</p></li>
           <li><h3 data-copy="skillTransport">Choose a mode of transport</h3><p data-copy="skillTransportText">Match the cargo to road, rail or sea transport.</p></li>
           <li><h3 data-copy="skillDocuments">Cross-check freight documents</h3><p data-copy="skillDocumentsText">Compare the number of packages and the cargo weight.</p></li>
-          <li><h3 data-copy="skillCost">Estimate transport costs</h3><p data-copy="skillCostText">Rework an estimate when time and costs change.</p></li>
+          <li><h3 data-copy="skillCost">Estimate transport costs</h3><p data-copy="skillCostText">Update an estimate when timing or costs change.</p></li>
         </ul>
       </div>
     </section>
 
-    <section class="section surface-muted" id="toolkit" aria-labelledby="toolkit-heading">
+    <section class="section surface-muted workshop" id="workshop" aria-labelledby="workshop-heading">
       <div class="shell">
-        <div class="toolkit-grid">
-          <div>
-            <h2 id="toolkit-heading" data-copy="toolkitHeading">Teacher Toolkit — Plug &amp; Teach</h2>
-            <p class="section-intro" data-copy="toolkitText">One editable PowerPoint contains the lesson from the opening quiz to the final discussion.</p>
-            <ul class="toolkit-list">
-              <li data-copy="toolkitNotes">A teaching script and timings in the speaker notes</li>
-              <li data-copy="toolkitTeams">A team simulation with a delivery plan and a worked solution</li>
-              <li data-copy="toolkitTests">Identical entry and exit quizzes, with answer keys and scoring instructions</li>
-            </ul>
-          </div>
-          <aside class="offline-card" aria-labelledby="offline-heading">
-            <h3 id="offline-heading" data-copy="offlineHeading">Before class</h3>
-            <p data-copy="offlineText">Save the PowerPoint to your computer or a USB drive. Open it locally and follow Presenter View, or print the speaker notes if you have one screen.</p>
-            <a class="button button-navy" href="downloads/LogiVoyra_Academy_Teacher_Toolkit.pptx" download data-copy="downloadPowerPoint">Download PowerPoint</a>
-            <small data-copy="deckLanguage">Editable PPTX · Slides and notes in Russian</small>
-          </aside>
-        </div>
-
-        <ul class="timeline" data-aria="timelineLabel" aria-label="45-minute lesson schedule">
-          <li><strong data-copy="timeOpening">0–4 min</strong><span data-copy="stageOpening">Opening and entry quiz</span></li>
-          <li><strong data-copy="timeGeography">4–12 min</strong><span data-copy="stageGeography">Transport geography</span></li>
-          <li><strong data-copy="timeDocuments">12–27 min</strong><span data-copy="stageDocuments">Cargo, documents and costs</span></li>
-          <li><strong data-copy="timeSimulation">27–39 min</strong><span data-copy="stageSimulation">Team simulation</span></li>
-          <li><strong data-copy="timeExit">39–45 min</strong><span data-copy="stageExit">Careers, exit quiz and wrap-up</span></li>
-        </ul>
-
-        <div class="previews" data-aria="previewsLabel" role="group" aria-label="PowerPoint slide previews">
-          <button type="button" class="preview" aria-haspopup="dialog" data-preview="previewGeography">
-            <img src="assets/slides/transport-geography.webp" alt="" width="1200" height="675" loading="lazy">
-            <span data-copy="previewGeography">Transport geography</span>
+        <h2 id="workshop-heading" data-copy="workshopHeading">The first masterclass</h2>
+        <p class="section-intro" data-copy="workshopText">Hasan introduced the class to logistics roles, then worked with students at their desks as they tackled written freight exercises.</p>
+        <div class="gallery" role="group" data-aria="galleryLabel" aria-label="Photographs from the first masterclass">
+          <button type="button" class="gallery-photo gallery-presentation" aria-haspopup="dialog" data-photo="photoPresent">
+            <img src="assets/photos/explaining-logistics.webp" alt="" loading="lazy">
+            <span data-copy="photoPresent">Explaining careers in logistics</span>
           </button>
-          <button type="button" class="preview" aria-haspopup="dialog" data-preview="previewSimulation">
-            <img src="assets/slides/team-simulation.webp" alt="" width="1200" height="675" loading="lazy">
-            <span data-copy="previewSimulation">Team simulation</span>
+          <button type="button" class="gallery-photo gallery-discussion" aria-haspopup="dialog" data-photo="photoDiscuss">
+            <img src="assets/photos/classroom-discussion.webp" alt="" loading="lazy">
+            <span data-copy="photoDiscuss">Discussing a student’s approach</span>
           </button>
-          <button type="button" class="preview" aria-haspopup="dialog" data-preview="previewQuiz">
-            <img src="assets/slides/class-quiz.webp" alt="" width="1200" height="675" loading="lazy">
-            <span data-copy="previewQuiz">Entry and exit quiz</span>
+          <button type="button" class="gallery-photo gallery-exercise" aria-haspopup="dialog" data-photo="photoExercise">
+            <img src="assets/photos/written-exercise.webp" alt="" loading="lazy">
+            <span data-copy="photoExercise">Working through a written exercise</span>
           </button>
         </div>
       </div>
     </section>
 
-    <section class="section case" id="case" aria-labelledby="case-heading">
-      <div class="shell">
-        <div class="section-title">
-          <h2 id="case-heading" data-copy="caseHeading">Khorgos – Baku</h2>
-          <p class="section-intro" data-copy="caseText">A documented shipment of railway components from Khorgos, China, to Baku, Azerbaijan.</p>
-        </div>
-        <div class="case-visuals">
-          <figure class="case-figure map-figure">
-            <div class="map-stage">
-              <img src="assets/case-map.webp" alt="" width="1458" height="805" loading="lazy">
-              <span class="map-context caspian" data-copy="caspian">Caspian Sea</span>
-              <span class="map-context kazakhstan" data-copy="kazakhstan">Kazakhstan</span>
-              <span class="map-point map-baku">
-                <span class="map-dot" aria-hidden="true"></span>
-                <span class="point-label" data-copy="baku">Baku</span>
-              </span>
-              <span class="map-point map-khorgos">
-                <span class="map-dot" aria-hidden="true"></span>
-                <span class="point-label" data-copy="khorgos">Khorgos</span>
-              </span>
-            </div>
-            <figcaption data-copy="mapCaption">Confirmed endpoints in the freight documents. Base map adapted from Natural Earth.</figcaption>
-          </figure>
-          <figure class="case-figure loading-figure">
-            <div class="loading-stage">
-              <img src="assets/photos/khorgos-loading.webp" data-alt="loadingAlt" alt="Wooden crates loaded into an open-sided trailer in Khorgos" loading="lazy">
-            </div>
-            <figcaption data-copy="loadingCaption">Loading the railway components in Khorgos</figcaption>
-          </figure>
-        </div>
-        <div class="figures-grid">
-          <div>
-            <h3 data-copy="cargoTitle">Cargo figures from the Packing List and Invoice</h3>
-            <dl class="cargo-numbers">
-              <div><dt data-copy="partsLabel">Railway components</dt><dd data-copy="partsValue">62,100</dd></div>
-              <div><dt data-copy="palletsLabel">Pallets</dt><dd>22</dd></div>
-              <div><dt data-copy="grossLabel">Gross weight</dt><dd data-copy="grossValue">22,066 kg</dd></div>
-              <div><dt data-copy="netLabel">Net weight</dt><dd data-copy="netValue">21,279 kg</dd></div>
-              <div><dt data-copy="volumeLabel">Volume</dt><dd data-copy="volumeValue">27.51 m³</dd></div>
-              <div><dt data-copy="invoiceLabel">Goods value (Commercial Invoice)</dt><dd data-copy="invoiceValue">$45,436.50</dd></div>
-            </dl>
-          </div>
-          <div class="estimate-panel">
-            <h3 data-copy="estimateTitle">Planning figures</h3>
-            <dl>
-              <div><dt data-copy="transitLabel">Stated delivery time</dt><dd data-copy="transitValue">14 days</dd></div>
-              <div><dt data-copy="costLabel">Estimated transport cost</dt><dd data-copy="costValue">About $2,000</dd></div>
-            </dl>
-          </div>
-        </div>
-        <div class="corridor-note">
-          <h3 data-copy="corridorTitle">Middle Corridor as a classroom option</h3>
-          <p data-copy="corridorText">Consider travelling through Kazakhstan to Aktau, crossing the Caspian Sea to Alat and continuing to Baku. Discuss which sailing schedule and transfer arrangements your team would need to verify.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section activity" id="activity" aria-labelledby="activity-heading">
-      <div class="shell activity-grid">
-        <div class="activity-copy">
-          <h2 id="activity-heading" data-copy="activityHeading">Plan the delivery</h2>
-          <p data-copy="activityText">Start with the case estimate of 14 days and about $2,000. Choose a proposed route and a document that shows both gross and net weight, then update the estimate for a classroom delay.</p>
-          <div class="delay-strip">
-            <div><strong data-copy="delayDays">+2 days</strong><span data-copy="delayDaysLabel">Added to the delivery time</span></div>
-            <div><strong data-copy="delayCost">+$300</strong><span data-copy="delayCostLabel">Added to the transport cost</span></div>
-          </div>
-        </div>
-        <form class="activity-form" id="activity-form" novalidate>
-          <div class="field">
-            <label for="route" data-copy="routeLabel">Proposed route</label>
-            <select id="route" name="route" required>
-              <option value="" data-copy="routePlaceholder">Choose a route</option>
-              <option value="caspian" data-copy="routeCaspian">Via Kazakhstan and the Caspian Sea</option>
-              <option value="land" data-copy="routeLand">Overland via Kazakhstan and Russia</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="document" data-copy="documentLabel">Document with gross and net weight</label>
-            <select id="document" name="document" required>
-              <option value="" data-copy="documentPlaceholder">Choose a document</option>
-              <option value="cmr" data-copy="documentCmr">CMR consignment note</option>
-              <option value="packing" data-copy="documentPacking">Packing List</option>
-              <option value="invoice" data-copy="documentInvoice">Commercial Invoice</option>
-              <option value="tir" data-copy="documentTir">Carnet TIR</option>
-            </select>
-          </div>
-          <div class="field-pair">
-            <div class="field">
-              <label for="duration" data-copy="durationField">New delivery time (days)</label>
-              <input id="duration" name="duration" type="number" inputmode="numeric" min="1" step="1" required>
-            </div>
-            <div class="field">
-              <label for="cost" data-copy="costField">New transport cost (USD)</label>
-              <input id="cost" name="cost" type="number" inputmode="numeric" min="0" step="1" required>
-            </div>
-          </div>
-          <p class="form-error" id="form-error" role="alert" hidden data-copy="formError">Choose a route and a document, then enter both estimates as whole numbers.</p>
-          <button class="button button-navy" type="submit" data-copy="checkAnswer">Check answers</button>
-          <section class="feedback" id="feedback" aria-labelledby="feedback-title" tabindex="-1" hidden>
-            <h3 id="feedback-title"></h3>
-            <ul id="feedback-items"></ul>
-          </section>
-        </form>
-      </div>
-    </section>
-
-    <section class="section" id="pilot" aria-labelledby="pilot-heading">
-      <div class="shell pilot-grid">
+    <section class="section reach" id="reach" aria-labelledby="reach-heading">
+      <div class="shell reach-panel">
         <div>
-          <h2 id="pilot-heading" data-copy="pilotHeading">The pilot lesson</h2>
-          <p class="section-intro" data-copy="pilotText">Founder Hasan Habibzada led a pilot geography lesson using the Khorgos–Baku case.</p>
-          <p class="credit" data-copy="pilotEvidence">Classroom photos show the maps and freight documents being discussed as pupils work on written exercises.</p>
+          <h2 id="reach-heading" data-copy="reachHeading">School rollout</h2>
+          <p data-copy="reachCredit">Figures reported by LogiVoyra Academy.</p>
         </div>
-        <aside class="targets" aria-labelledby="targets-heading">
-          <h3 id="targets-heading" data-copy="targetsHeading">Expansion targets</h3>
-          <dl>
-            <div><dt data-copy="schools">Schools</dt><dd>5</dd></div>
-            <div><dt data-copy="students">Students</dt><dd>600–700</dd></div>
-          </dl>
-        </aside>
+        <dl class="reach-stats">
+          <div><dt data-copy="reachSchools">Schools with the programme</dt><dd>5</dd></div>
+          <div><dt data-copy="reachStudents">Students reached</dt><dd>600–700</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section surface-muted" id="confirmation" aria-labelledby="confirmation-heading">
+      <div class="shell confirmation-grid">
+        <div>
+          <h2 id="confirmation-heading" data-copy="confirmationHeading">Confirmation from the freight company</h2>
+          <p class="section-intro" data-copy="confirmationText">The company owner can confirm Hasan Habibzada’s work developing and carrying out LogiVoyra Academy in a signed statement.</p>
+        </div>
+        <div class="confirmation-panel">
+          <h3 data-copy="confirmationDocument">Signed statement</h3>
+          <p id="confirmation-pending" data-copy="confirmationPending">Space reserved for the document.</p>
+          <a class="button button-navy" id="confirmation-file" target="_blank" rel="noopener" data-copy="openConfirmation" hidden>Open signed statement</a>
+        </div>
       </div>
     </section>
   </main>
@@ -246,16 +122,16 @@
   <footer class="site-footer">
     <div class="shell footer-inner">
       <span>LogiVoyra Academy</span>
-      <a href="downloads/LogiVoyra_Academy_Teacher_Toolkit.pptx" download data-copy="downloadLesson">Download lesson</a>
+      <a href="#top" data-copy="backToTop">Back to top</a>
     </div>
   </footer>
 
-  <dialog class="slide-dialog" id="slide-dialog" aria-labelledby="slide-title">
-    <form method="dialog" class="slide-dialog-header">
-      <h2 id="slide-title"></h2>
-      <button class="close-dialog" type="submit" data-copy="closePreview">Close</button>
+  <dialog class="photo-dialog" id="photo-dialog" aria-labelledby="photo-title">
+    <form method="dialog" class="photo-dialog-header">
+      <h2 id="photo-title"></h2>
+      <button class="close-dialog" type="submit" data-copy="closePhoto">Close</button>
     </form>
-    <img id="slide-image" alt="">
+    <img id="photo-image" alt="">
   </dialog>
 </body>
 </html>

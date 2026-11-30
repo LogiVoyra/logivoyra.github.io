@@ -6,18 +6,13 @@ const alternativeText = document.querySelectorAll("[data-alt]");
 const accessibleLabels = document.querySelectorAll("[data-aria]");
 const menuToggle = document.querySelector(".menu-toggle");
 const navigation = document.getElementById("site-nav");
-const dialog = document.getElementById("slide-dialog");
-const slideTitle = document.getElementById("slide-title");
-const slideImage = document.getElementById("slide-image");
-const form = document.getElementById("activity-form");
-const fields = [...form.querySelectorAll("select, input")];
-const errorMessage = document.getElementById("form-error");
-const feedback = document.getElementById("feedback");
-const feedbackTitle = document.getElementById("feedback-title");
-const feedbackItems = document.getElementById("feedback-items");
+const dialog = document.getElementById("photo-dialog");
+const photoTitle = document.getElementById("photo-title");
+const photoImage = document.getElementById("photo-image");
+const confirmationLink = document.getElementById("confirmation-file");
 
+let activePhoto = null;
 let currentLanguage = "en";
-let activePreview = null;
 
 function setMenu(open) {
   navigation.classList.toggle("is-open", open);
@@ -35,80 +30,30 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-function updatePreviewLabels() {
-  if (!activePreview) return;
-  const label = translations[currentLanguage][activePreview.dataset.preview];
-  slideTitle.textContent = label;
-  slideImage.alt = label;
+function updatePhotoLabels() {
+  if (!activePhoto) return;
+  const caption = translations[currentLanguage][activePhoto.dataset.photo];
+  photoTitle.textContent = caption;
+  photoImage.alt = caption;
 }
 
-for (const button of document.querySelectorAll("[data-preview]")) {
+for (const button of document.querySelectorAll("[data-photo]")) {
   button.addEventListener("click", () => {
-    activePreview = button;
-    updatePreviewLabels();
-    slideImage.src = button.querySelector("img").src;
+    activePhoto = button;
+    updatePhotoLabels();
+    photoImage.src = button.querySelector("img").src;
     dialog.showModal();
   });
 }
 dialog.addEventListener("close", () => {
-  activePreview = null;
+  activePhoto = null;
 });
 
-function renderFeedback() {
-  const copy = translations[currentLanguage];
-  const { route, document: documentChoice, duration, cost } = form.elements;
-  const packingCorrect = documentChoice.value === "packing";
-  const durationCorrect = duration.valueAsNumber === 16;
-  const costCorrect = cost.valueAsNumber === 2300;
-
-  feedbackTitle.textContent = packingCorrect && durationCorrect && costCorrect
-    ? copy.feedbackCorrectTitle
-    : copy.feedbackReviewTitle;
-
-  const routeMessage = route.value === "caspian" ? copy.feedbackCaspian : copy.feedbackLand;
-  const checks = [
-    { text: routeMessage },
-    { text: copy.feedbackPacking, correct: packingCorrect },
-    { text: copy.feedbackDuration, correct: durationCorrect },
-    { text: copy.feedbackCost, correct: costCorrect },
-  ];
-  const items = checks.map(({ text, correct }) => {
-    const item = document.createElement("li");
-    if (correct === undefined) {
-      item.textContent = text;
-      return item;
-    }
-    const status = document.createElement("strong");
-    status.textContent = correct ? copy.answerCorrect : copy.answerReview;
-    item.dataset.result = correct ? "correct" : "review";
-    item.append(status, " ", text);
-    return item;
-  });
-
-  feedbackItems.replaceChildren(...items);
+if (confirmationFile.trim()) {
+  confirmationLink.href = confirmationFile.trim();
+  confirmationLink.hidden = false;
+  document.getElementById("confirmation-pending").hidden = true;
 }
-
-form.addEventListener("input", () => {
-  feedback.hidden = true;
-  errorMessage.hidden = true;
-  fields.forEach((field) => field.removeAttribute("aria-invalid"));
-});
-
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const invalidFields = fields.filter((field) => !field.validity.valid);
-  errorMessage.hidden = invalidFields.length === 0;
-  if (invalidFields.length > 0) {
-    feedback.hidden = true;
-    invalidFields.forEach((field) => field.setAttribute("aria-invalid", "true"));
-    invalidFields[0].focus();
-    return;
-  }
-
-  renderFeedback();
-  feedback.hidden = false;
-  feedback.focus();
-});
 
 function changeLanguage(language) {
   const copy = translations[language];
@@ -119,16 +64,13 @@ function changeLanguage(language) {
   document.querySelector('meta[name="description"]').content = copy.siteDescription;
   document.querySelector('meta[property="og:title"]').content = copy.siteTitle;
   document.querySelector('meta[property="og:description"]').content = copy.siteDescription;
-
   textElements.forEach((element) => { element.textContent = copy[element.dataset.copy]; });
   alternativeText.forEach((element) => { element.alt = copy[element.dataset.alt]; });
   accessibleLabels.forEach((element) => { element.setAttribute("aria-label", copy[element.dataset.aria]); });
   languageButtons.forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   });
-
-  if (!feedback.hidden) renderFeedback();
-  updatePreviewLabels();
+  updatePhotoLabels();
 }
 
 let savedLanguage = null;
